@@ -1,3 +1,4 @@
+# Methods
 ## `__init__`
 *python_aternos.Client.**&#95;&#95;init&#95;&#95;(self, username, md5=None, password=None)***
  - `username` - your Aternos account username.
