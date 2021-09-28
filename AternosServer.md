@@ -9,6 +9,11 @@
 Starts Aternos server.
  - `accepteula` (optional) - automatically accepts the EULA if needed.
 
+Raises [AternosServerStartError](https://github.com/DarkCat09/python-aternos/wiki/Errors-(Exceptions)#aternosserverstarterror), when it is unable to start server for one of the reasons below:
+ - EULA was not accepted and `accepteula=False`,
+ - The server is already running,
+ - Other reason (its code is in the error message).
+
 Example:
 ```python
 servers[0].start()
