@@ -9,4 +9,4 @@ It uses `requests`, `cloudscraper` (to avoid Cloudflare protection) and `lxml` (
 Unlike the [Duerocraft's API](https://github.com/Duerocraft/AternosAPI), this API supports logging in Aternos account.  
 You don't need to find credentials information in cookies, headers...
 
-Docs can be found on this wiki.
+[Docs](https://github.com/DarkCat09/python-aternos/wiki/Client-(entry-point)) can be found on this wiki.
