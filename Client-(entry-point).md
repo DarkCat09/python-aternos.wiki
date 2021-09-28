@@ -20,7 +20,7 @@ aternos = Client('example', md5='cc03e747a6afbbcbf8be7668acfebee5')
 
 ## `get_servers`
 *python_aternos.Client.**get_servers(self)***  
-Returns `AternosServer` list.
+Returns [`AternosServer`](https://github.com/DarkCat09/python-aternos/wiki/AternosServer) list.
 
 Example:
 ```python
